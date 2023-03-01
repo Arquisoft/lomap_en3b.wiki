@@ -18,3 +18,20 @@
 
 
 ![image](https://user-images.githubusercontent.com/79209608/222259504-2365dfdb-0702-4e59-ad69-3719a66095ee.png)
+
+
+# Frontend 
+
+* [React 101](https://github.com/Arquisoft/lomap_en3b/wiki/React-101)
+* [JSX](https://github.com/Arquisoft/lomap_en3b/wiki/JSX)
+
+![image](https://user-images.githubusercontent.com/79209608/222260687-f3180371-2111-4bb0-a43f-629499a33286.png)
+
+
+
+
+
+# Backend
+
+
+![image](https://user-images.githubusercontent.com/79209608/222260526-a7eb9eaa-5bfb-4f23-ab68-06648484ad12.png)
