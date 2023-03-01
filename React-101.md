@@ -1,15 +1,19 @@
-# ¿What is react?
+# What is react?
+
+React is a Javascript library for frontend developement, that can be used both for mobile and web applications.
 
 
-
-## ¿Isn't joining JS , CSS & HTML a coupled solution?
+## Isn't joining JS , CSS & HTML a coupled solution?
 Well , that depends on the point of view.
  Indeed, that code will be mixed. React is focused on separating elements by FUNCTIONALITY, to promove REUSABILITY OF CODE. 
 When using React logic and structure are inseparable.
 
 ## Components
 They are diferent elements of the User Interface that are intended to be reused and combined. All of these components are Javascript objects.
-They are described  making use of JSX, which is an extension of the Javascript language. It's really similar to HTML. And offers an important Feature: The virtual DOM, that stores a copy in memory of the DOM. 
+
+### How do components work?
+They are described  making use of JSX, which is an extension of the Javascript language. It's really similar to HTML. And offers an important Feature: The virtual DOM, that stores a copy in memory of the DOM. This virtual DOM allows the application to display changes in it's user interface without forcing the user to refresh. And its because of that, that React apps are usually SPA (Single Page Applications).
+
 
 ## State
 
