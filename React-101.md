@@ -1,0 +1,36 @@
+# ¿What is react?
+
+
+
+## ¿Isn't joining JS , CSS & HTML a coupled solution?
+Well , that depends on the point of view.
+ Indeed, that code will be mixed. React is focused on separating elements by FUNCTIONALITY, to promove REUSABILITY OF CODE. 
+When using React logic and structure are inseparable.
+
+## Components
+They are diferent elements of the User Interface that are intended to be reused and combined. All of these components are Javascript objects.
+They are described  making use of JSX, which is an extension of the Javascript language. It's really similar to HTML. And offers an important Feature: The virtual DOM, that stores a copy in memory of the DOM. 
+
+## State
+
+Each component has one, that can only be shared with it's own children.
+There exists a GLOBAL state all components have access to. It can be accessed using the **context** api.
+ 
+### Context api 
+"Context **lets the parent component make some information available to any component** in the tree below it—no matter how deep—without passing it explicitly through props." _The complete documentation can be accessed via [React's context api docs ](https://beta.reactjs.org/learn/passing-data-deeply-with-context)_
+
+_Important: Context should be used only **when many components at different nesting levels** require the use of certain data. If we make use of this api when it's not really necessary, and composition of components is not taken into account, these compontents will become less and less reusable_. Some tips are also provided in this article of the React Docs. [Before You Use Context](https://reactjs.org/docs/context.html)
+
+
+Context is kind of a new api , no react-based api existed for this. So it's usual to see programs making use of Redux, an open-source Javascript library.
+
+
+## Sources
+
+In order to write this wiki , we have consulted the following sources:
+
+>https://beta.reactjs.org/
+
+>Notes taken in professor's Pablo González class.
+
+>https://www.youtube.com/watch?v=lWQ69WX7-hA&ab_channel=EDteam
