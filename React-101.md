@@ -9,11 +9,59 @@ Well , that depends on the point of view.
  Indeed, that code will be mixed. React is focused on separating elements by FUNCTIONALITY, to promove REUSABILITY OF CODE. 
 When using React logic and structure are inseparable.
 
-## Components
+## Elements
+They are the smallest unit react works with. They represent the most basic items. They describe, literally what we see on the screen. They 
+
 They are diferent elements of the User Interface that are intended to be reused and combined. All of these components are Javascript objects.
 
 ### How do components work?
-They are described  making use of JSX, which is an extension of the Javascript language. It's really similar to HTML. And offers an important Feature: The virtual DOM, that stores a copy in memory of the DOM. This virtual DOM allows the application to display changes in it's user interface without forcing the user to refresh. And its because of that, that React apps are usually SPA (Single Page Applications).
+Usually , components are described  making use of JSX, which is an extension of the Javascript language. It's really similar to HTML.
+
+### Virtual DOM aka React DOM
+
+This framework offers an important Feature: The _virtual DOM (React DOM)_ , that stores a copy in memory of the DOM. It allows the application to display changes in it's user interface _without_ forcing the user to _refresh_. It's because of that, that React apps are usually SPA (Single Page Applications).
+
+#### JSX
+![image](https://user-images.githubusercontent.com/79209608/222249945-706c7b37-a3ac-46ce-b6d3-9ba7deb88803.png)
+
+_In this example, I create an object called "ourApp" , where I store information related to LoMap._
+
+![image](https://user-images.githubusercontent.com/79209608/222253613-8d9cc888-fba8-4f57-9ad3-ff01c366fc52.png)
+
+_JSX , allows me to later include the info stored in a JS object into the user interface , by using a syntax I'm in some degree familiar with , a syntax very similar to html._
+
+Now , let's see our first webpage with react :) 
+
+![image](https://user-images.githubusercontent.com/79209608/222253297-ac27803a-63d0-4d06-a025-c44ca62a2f60.png)
+
+Omg! What's going on! The image is not showing up , but also , there are no errors on the console...
+**IMPORTANT** REMEMEBER that , even though JSX looks a lot like HTML ... it's *not* html , is JAVASCRIPT! That means , that you'll have to keep your JS senses on. In order to use an image, we need to tell node.js 's WebPack that we need that image  + actually import the image into the page.
+That means:
+First-> 
+![image](https://user-images.githubusercontent.com/79209608/222255055-be5938d9-43c2-4e83-ac6f-bf95edbd0201.png)
+
+Second->
+![image](https://user-images.githubusercontent.com/79209608/222255024-266512ac-c6e9-4727-986d-ae5f9e5ac0cc.png)
+
+ Another problem...
+
+![image](https://user-images.githubusercontent.com/79209608/222255388-504c0d91-a56c-4863-b71d-2b9b0b458c1b.png)
+
+Lets create a folder for images inside the src then..Bingo!
+![image](https://user-images.githubusercontent.com/79209608/222255842-376fc972-2e88-4768-8edc-5c3621c4b499.png)
+
+_Resizing should be done with css to support accesibility and responsiveness :)_
+
+
+The most importatn part of this section is to remind the person reading that ** JSX IS NOT HTML ** and so, many things are not exactly equal.
+More examples are described here [FreeCodeCamp article](https://www.freecodecamp.org/news/html-vs-jsx-whats-the-difference/).
+
+
+_Note: JSX uses the CamelCase convention._
+
+
+
+### Communications
 
 ![image](https://user-images.githubusercontent.com/79209608/222156793-cb4fdefc-d4f0-4e32-bd0d-0911d6a11631.png)
 
@@ -44,3 +92,5 @@ In order to write this wiki , we have consulted the following sources:
 >https://www.youtube.com/watch?v=lWQ69WX7-hA&ab_channel=EDteam
 
 > https://brainhub.eu/library/react-security-scalability
+
+>https://www.freecodecamp.org 
