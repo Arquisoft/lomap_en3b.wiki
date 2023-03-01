@@ -1,6 +1,7 @@
 # What is react?
 
 React is a Javascript library for frontend developement, that can be used both for mobile and web applications.
+![image](https://user-images.githubusercontent.com/79209608/222157087-4e4090f9-44a6-4866-bf3b-83cd2f0f65f7.png)
 
 
 ## Isn't joining JS , CSS & HTML a coupled solution?
@@ -13,6 +14,9 @@ They are diferent elements of the User Interface that are intended to be reused 
 
 ### How do components work?
 They are described  making use of JSX, which is an extension of the Javascript language. It's really similar to HTML. And offers an important Feature: The virtual DOM, that stores a copy in memory of the DOM. This virtual DOM allows the application to display changes in it's user interface without forcing the user to refresh. And its because of that, that React apps are usually SPA (Single Page Applications).
+
+![image](https://user-images.githubusercontent.com/79209608/222156793-cb4fdefc-d4f0-4e32-bd0d-0911d6a11631.png)
+
 
 
 ## State
@@ -38,3 +42,5 @@ In order to write this wiki , we have consulted the following sources:
 >Notes taken in professor's Pablo González class.
 
 >https://www.youtube.com/watch?v=lWQ69WX7-hA&ab_channel=EDteam
+
+> https://brainhub.eu/library/react-security-scalability
