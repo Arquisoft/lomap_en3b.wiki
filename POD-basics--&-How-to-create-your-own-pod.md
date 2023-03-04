@@ -75,3 +75,5 @@ _**IMPORTANT: PodBrowser is deprecated since February 27th, 2023. Since no other
 
 [how does solid work](http://solid.georgetown.domains/technical-component/)
 
+
+[Decentrelized Identity article](https://blog.ippon.tech/beginning-decentralized-identity-applications-with-solid/)
