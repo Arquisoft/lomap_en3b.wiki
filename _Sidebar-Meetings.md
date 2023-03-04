@@ -32,6 +32,6 @@
 
 
 # Backend
-
+[Pod 101 + How to create a pod](https://github.com/Arquisoft/lomap_en3b/wiki/POD-basics---How-to-create-your-own-pod)
 
 ![image](https://user-images.githubusercontent.com/79209608/222260526-a7eb9eaa-5bfb-4f23-ab68-06648484ad12.png)
