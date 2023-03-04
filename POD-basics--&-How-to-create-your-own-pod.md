@@ -64,3 +64,14 @@ then you'll find your pod:
 _**IMPORTANT: PodBrowser is deprecated since February 27th, 2023. Since no other option has been provided yet , we will keep working with it for this subject (academic year 2022-2023)**_
 [PodBrowser deprecation announcement](https://forum.solidproject.org/t/podbrowser-deprecation-announcement/6212)
 
+
+# Sources
+
+[Solid org docs](https://solidproject.org/users/get-a-pod)
+
+[Inrupt Docs](https://docs.inrupt.com/)
+
+[Solid project forum](https://forum.solidproject.org)
+
+[how does solid work](http://solid.georgetown.domains/technical-component/)
+
