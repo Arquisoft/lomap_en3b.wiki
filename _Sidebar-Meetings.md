@@ -37,4 +37,6 @@
 * [Pod 101 + How to create a pod](https://github.com/Arquisoft/lomap_en3b/wiki/POD-basics---How-to-create-your-own-pod)
 * [Login a user with @inrupt/solid-client-authn-browser](https://github.com/Arquisoft/lomap_en3b/wiki/Login-a-user-with-@inrupt-solid-client-authn-browser)
 * [Get Pods with @inrupt/solid-client](https://github.com/Arquisoft/lomap_en3b/wiki/Get-Pods-with-@inrupt-solid-client)
-* [SolidDataset management using Inrupt](https://github.com/Arquisoft/lomap_en3b/wiki/SolidDataset-management-using-Inrupt)![image](https://user-images.githubusercontent.com/79209608/222260526-a7eb9eaa-5bfb-4f23-ab68-06648484ad12.png)
+* [SolidDataset management using Inrupt](https://github.com/Arquisoft/lomap_en3b/wiki/SolidDataset-management-using-Inrupt)
+
+![image](https://user-images.githubusercontent.com/79209608/222260526-a7eb9eaa-5bfb-4f23-ab68-06648484ad12.png)
