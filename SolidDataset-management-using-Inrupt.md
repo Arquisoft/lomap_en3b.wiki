@@ -1,4 +1,3 @@
-https://docs.inrupt.com/developer-tools/api/javascript/solid-client/modules/resource_solidDataset.html
 # Accesss to a specific SolidDataset inside Solid POD knowing its path
 Imports from @inrupt/solid-client needed
 > * getSolidDataset
@@ -57,3 +56,8 @@ Using `saveSolidDatasetAt<Dataset>(url, solidDataset, options?): Promise<Dataset
 > Returns a Promise resolving to a SolidDataset containing the stored data, or rejecting if saving it failed.
 
 It can be used like `await saveSolidDatasetAt(ListUrl, ReadingList,{ fetch: fetch } );`
+
+# More information:
+* [Module: resource/solidDataset](https://docs.inrupt.com/developer-tools/api/javascript/solid-client/modules/resource_solidDataset.html)
+* [Module: interfaces](https://docs.inrupt.com/developer-tools/api/javascript/solid-client/modules/interfaces.html#thing)
+* [RDF - Turtle](https://www.w3.org/TR/turtle/)
