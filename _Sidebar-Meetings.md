@@ -20,7 +20,7 @@
 
 * [23-03-2023](https://github.com/Arquisoft/lomap_en3b/wiki/Meeting-23-03-2023)
 
-* [30-03-2023](https://github.com/Arquisoft/lomap_en3b/wiki/Meeting-23-03-2023)
+* [30-03-2023](https://github.com/Arquisoft/lomap_en3b/wiki/Meeting--30-03-2023)
 
 * [14-04-2023](https://github.com/Arquisoft/lomap_en3b/wiki/Meeting-23-03-2023)
 
