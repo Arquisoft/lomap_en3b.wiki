@@ -1,4 +1,4 @@
-#Use LoMap!
+# Use LoMap!
 * [Azure deployment in a VM]()
 # Meetings 
 
