@@ -1,3 +1,5 @@
+#Use LoMap!
+* [Azure deployment in a VM]()
 # Meetings 
 
 * [02-02-2023](https://github.com/Arquisoft/lomap_en3b/wiki/Meeting--02-02-2023)
