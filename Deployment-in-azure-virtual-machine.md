@@ -1,7 +1,7 @@
 For this deployment, we used an Azure virtual machine with the following especifications:
 
 Once the machine was created, we connected to it in order to install docker:
-[FOTO SSH CENSURADA]
+![image](https://user-images.githubusercontent.com/79209608/233721867-7dd8f029-e833-4b47-a99b-bf3051d364c4.png)
 
 Once we acceded to the machine, we updated the apt repositories from where the machine downloads the packages, libraries, programs..
 
