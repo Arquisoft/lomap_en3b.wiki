@@ -1,5 +1,5 @@
 # Use LoMap!
-* [Azure deployment in a VM]()
+* [Azure deployment in a VM](https://github.com/Arquisoft/lomap_en3b/wiki/Deployment-in-azure-virtual-machine)
 # Meetings 
 
 * [02-02-2023](https://github.com/Arquisoft/lomap_en3b/wiki/Meeting--02-02-2023)
