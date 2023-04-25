@@ -20,8 +20,11 @@ Then , the workflow was adapted to the architecture of or own app.
 # Problems encountered along the way
 
 I access the ip / domain and it does not connect.. 
+
         * Check your docker file is accurate, and has the command ["npm","run","start"] (we had this line commented)!
+
         * HAVE YOU OPENED THE PORTS ON THE VIRTUAL MACHINE? :) Because ours werent open at first :)
+
 
 
 
