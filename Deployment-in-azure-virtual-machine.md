@@ -28,29 +28,38 @@ I access the ip / domain and it does not connect..
 *         HAVE YOU OPENED THE PORTS ON THE VIRTUAL MACHINE? :) Because ours werent open at first :)
 
 
-I managed to host my app, but it seems like it does not log into inrupt? Even if my login data is correct..
+# I managed to host my app, but it seems like it does not log into inrupt? Even if my login data is correct..
 
     This happens because inrupt works with HTTPS only. In order to  have an https connection in your web , you'll need TLS/SSL certificates.
 
-For that , we will create a key vault following the default steps:
+## Attempt 1 (failed for me) :
 
-![image](https://user-images.githubusercontent.com/79209608/234395584-b09e6b78-dd28-4a1f-bede-beab2f7afcd8.png)
-
-after fullfilling the form , we obtain the following resource.
-
-![image](https://user-images.githubusercontent.com/79209608/234396239-72c63094-b646-40ed-b790-b0852443b85d.png)
-
-then , we go to certificates and we click on generating one.
-
-![image](https://user-images.githubusercontent.com/79209608/234396876-1be6d669-d27c-4255-b592-b6a5926e61b9.png)
-
-once it was indeed created, it will be disabled. We need to enable it manually.
-
-![image](https://user-images.githubusercontent.com/79209608/234397075-60238dab-052e-4066-9b5b-5e6cef7876e4.png)
-
-
+ I created a keyvault in azure, and generated a tls certificate. Azure suggest to make this BEFORE creating the machine. There's probably a way to adapt it to an existing machine, but I could not do it.
 
 read the original tutorial by azure [here](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/tutorial-secure-web-server)
+
+## Attempt2: Telling react to use https.
+First, we create the certificates using openssl ( do this inside a designated folder) 
+
+`openssl req -x509 -newkey rsa:2048 -keyout key.pem -out cert.pem -days 365`
+
+
+two files will be created
+
+![image](https://user-images.githubusercontent.com/79209608/234528083-e52e5047-5bcb-46ec-9965-c29092ea145e.png)
+
+
+now we need our react app to be using those files. For that , we will change the start script on package.json , and insert the following:
+
+`“start”: “export HTTPS=true&&SSL_CRT_FILE=cert.pem&&SSL_KEY_FILE=key.pem react-scripts start”,`
+
+
+### Stuck here: 
+
+I dont see how could i do this without exposing the certificates on git, since the image requires them to be inside the webapp so package.json can access them ?
+
+I tried searching on how to access .env files from the package.json, but still it would not make sense since the image will be created from the repo , and then in the machine we dont have the code...
+
 
 
 
